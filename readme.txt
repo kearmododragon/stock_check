@@ -198,9 +198,9 @@ Development
 
 Stage 1 — Project Setup & Database Schema
 
-Repository and folder structure [ ]
+Repository and folder structure [ X ]
 
-Virtual environment and dependency setup [ ]
+Virtual environment and dependency setup [ X ]
 
 PostgreSQL database configuration [ ]
 
