@@ -196,23 +196,23 @@ JavaScript / React (or HTMX / HTML & CSS)
 
 Development
 
-Stage 1 — Project Setup & Database Schema
+-----Stage 1 — Project Setup & Database Schema-----
 
 Repository and folder structure [ X ]
 
 Virtual environment and dependency setup [ X ]
 
-PostgreSQL database configuration [ ]
+PostgreSQL database configuration [ X ]
 
-SQLAlchemy models (stock_items, stock_logs, events) [ ]
+SQLAlchemy models (stock_items, stock_logs, events) [ X ]
 
-Initial Alembic migration [ ]
+Initial Alembic migration [ X ]
 
-Stage 2 — Core API & Business Logic
+-----Stage 2 — Core API & Business Logic-----
 
-Pydantic request/response schemas [ ]
+Pydantic request/response schemas [ X ]
 
-Stock CRUD and quick-adjust endpoints [ ]
+Stock CRUD and quick-adjust endpoints [ X ]
 
 Event CRUD and upcoming window endpoints [ ]
 
@@ -220,7 +220,7 @@ Event-impact threshold logic [ ]
 
 Burn-rate, days-remaining, and minimum purchase order service [ ]
 
-Stage 3 — Visual Dashboard & Stock UI
+-----Stage 3 — Visual Dashboard & Stock UI-----
 
 Upcoming events view and add-event form [ ]
 
@@ -230,7 +230,7 @@ Stock cards with image above name, visual level bar, quick - / + updates, and re
 
 Suggested minimum order display [ ]
 
-Stage 4 — Testing, Automation & Deployment
+-----Stage 4 — Testing, Automation & Deployment-----
 
 pytest unit and endpoint tests [ ]
 
